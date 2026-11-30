@@ -74,7 +74,7 @@ jobs:
 
       - run: echo "/opt/python/cp312-cp312/bin" >> $GITHUB_PATH
       - run: uv build --sdist --wheel .
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist/
