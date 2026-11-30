@@ -9,7 +9,7 @@ select = ["E", "W", "F", "A", "B", "I", "CPY"]
 ignore = ["B008"]
 
 [lint.flake8-copyright]
-notice-rgx = '(?i)# SPDX-FileCopyrightText: Aresys S\.r\.l\. <info@aresys\.it>\s*\n\s*# SPDX-License-Identifier: MIT'
+notice-rgx = '(?i)# SPDX-FileCopyrightText: Aresys S\.r\.l\. <info@aresys\.it>(?: and project authors)?\s*\n\s*# SPDX-License-Identifier: MIT'
 
 [format]
 docstring-code-format = true
