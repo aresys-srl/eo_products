@@ -8,6 +8,12 @@ tags:
 
 # Changelog
 
+## v1.1.4
+
+**New Features**
+
+- Added reader for NISAR RSLC L1 products
+
 ## v1.1.3
 
 **New Features**

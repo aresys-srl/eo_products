@@ -51,6 +51,7 @@ EO Products currently supports the following L1 SAR products:
 - **RADARSAT-2**: SLC, GRD products [scansar, stripmap]
 - **TerraSAR-X**: SLC and GRD products [scansar (GRD only), stripmap]
 - **STRIX (Synspective)**: SLC products [stripmap, spotlight]
+- **NISAR**: RSLC products [sweepsar]
 
 The following DEM products are supported:
 

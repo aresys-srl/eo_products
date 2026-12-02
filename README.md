@@ -37,6 +37,7 @@ EO Products currently supports the following SAR products:
 | **TerraSAR-X** | SLC and GRD [scansar (GRD only), stripmap, spotlight] |
 | **PAZ** | SLC and GRD [scansar (GRD only), stripmap, spotlight] |
 | **STRIX (Synspective)** | SLC [stripmap, spotlight] |
+| **NISAR** | RSLC [sweepsar] |
 
 The following DEM products are supported:
 
