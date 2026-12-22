@@ -8,6 +8,13 @@ tags:
 
 # Changelog
 
+## v1.1.4
+
+**Other Changes**
+
+- Added first and last valid samples to burst info dataclass
+- Updated the Sentinel-1 reader to populate burst info with new quantities, when available
+  
 ## v1.1.3
 
 **New Features**
