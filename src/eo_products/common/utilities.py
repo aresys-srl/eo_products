@@ -196,6 +196,11 @@ class BurstInfo:
     azimuth_start_times: np.ndarray  # zero doppler azimuth time of the first line of this burst
     range_start_times: np.ndarray  # zero doppler range time of the first sample of this burst
 
+    # valid sample indices within each burst. The number of elements in the tuple should match the number of bursts
+    # Each element in the array corresponds to the valid sample indices for each line within the burst
+    first_valid_sample: tuple[np.ndarray, ...] | None = None  # first valid sample within each burst
+    last_valid_sample: tuple[np.ndarray, ...] | None = None  # last valid sample within each burst
+
 
 @dataclass
 class SwathInfo:
