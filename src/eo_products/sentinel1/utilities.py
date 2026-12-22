@@ -272,6 +272,10 @@ def burst_info_from_metadata(burst_node: etree._Element, raster_info: RasterInfo
     azimuth_start_times = np.array(
         [PreciseDateTime.from_utc_string(t.text) for t in bursts.findall("./burst/azimuthTime")]
     )
+    first_valid_samples = tuple(
+        np.asarray(t.text.split(), dtype=int) for t in bursts.findall("./burst/firstValidSample")
+    )
+    last_valid_samples = tuple(np.asarray(t.text.split(), dtype=int) for t in bursts.findall("./burst/lastValidSample"))
 
     if numerosity == 0:
         # stripmap case
@@ -290,6 +294,8 @@ def burst_info_from_metadata(burst_node: etree._Element, raster_info: RasterInfo
         samples_per_burst=samples_per_burst,
         azimuth_start_times=azimuth_start_times,
         range_start_times=np.repeat(raster_info.samples.start, numerosity),
+        first_valid_sample=first_valid_samples,
+        last_valid_sample=last_valid_samples,
     )
 
 
